@@ -2,17 +2,17 @@
   "username": "ClarusIubar",
   "window": {
     "start": "2025-11-30",
-    "end": "2026-12-01",
-    "totalDays": 367
+    "end": "2026-12-02",
+    "totalDays": 368
   },
   "summary": {
-    "totalContributions": 39878,
-    "activeDays": 290,
+    "totalContributions": 39880,
+    "activeDays": 291,
     "maxDayCount": 594,
     "currentMonth": "2026-12",
-    "currentMonthContributions": 0,
-    "currentMonthActiveDays": 0,
-    "generatedAt": "2026-11-30T16:07:58.105Z"
+    "currentMonthContributions": 8,
+    "currentMonthActiveDays": 1,
+    "generatedAt": "2026-12-01T16:10:18.708Z"
   },
   "calendar": {
     "apiColors": [
@@ -28,15 +28,15 @@
       "#39d353"
     ],
     "isHalloween": false,
-    "levelAssignmentFingerprint": "d242fc610310f32397ca36d96d9d0aeb30fae4c0643c27cb8ab74f9939b8b877"
+    "levelAssignmentFingerprint": "b290c6e471a4d67c9add528c21cb4d7c1b0e79bd736d64347b0295fd33826e26"
   },
   "levels": [
     {
       "key": "FIRST_QUARTILE",
       "label": "Q1",
-      "days": 161,
-      "share": 0.5551724137931034,
-      "shareOfYear": 0.43869209809264303,
+      "days": 162,
+      "share": 0.5567010309278351,
+      "shareOfYear": 0.44021739130434784,
       "color": "#0e4429",
       "githubColor": "#9be9a8"
     },
@@ -44,8 +44,8 @@
       "key": "SECOND_QUARTILE",
       "label": "Q2",
       "days": 96,
-      "share": 0.3310344827586207,
-      "shareOfYear": 0.2615803814713896,
+      "share": 0.32989690721649484,
+      "shareOfYear": 0.2608695652173913,
       "color": "#006d32",
       "githubColor": "#40c463"
     },
@@ -53,8 +53,8 @@
       "key": "THIRD_QUARTILE",
       "label": "Q3",
       "days": 19,
-      "share": 0.06551724137931035,
-      "shareOfYear": 0.051771117166212535,
+      "share": 0.06529209621993128,
+      "shareOfYear": 0.051630434782608696,
       "color": "#26a641",
       "githubColor": "#30a14e"
     },
@@ -62,67 +62,43 @@
       "key": "FOURTH_QUARTILE",
       "label": "Q4",
       "days": 14,
-      "share": 0.04827586206896552,
-      "shareOfYear": 0.03814713896457766,
+      "share": 0.048109965635738834,
+      "shareOfYear": 0.03804347826086957,
       "color": "#39d353",
       "githubColor": "#216e39"
     }
   ],
   "freshness": {
     "status": "current",
-    "dataThrough": "2026-12-01",
+    "dataThrough": "2026-12-02",
     "comparison": {
       "changed": true,
       "changes": [
         {
           "kind": "totalContributions",
-          "before": 39868,
-          "after": 39878
+          "before": 39878,
+          "after": 39880
         },
         {
           "kind": "window.end",
-          "before": "2026-11-30",
-          "after": "2026-12-01"
+          "before": "2026-12-01",
+          "after": "2026-12-02"
         },
         {
           "kind": "levelAssignments",
-          "before": "49741603edfb31488edc228cacada2db48c17d73ab9976eee10cee6cb8e977de",
-          "after": "d242fc610310f32397ca36d96d9d0aeb30fae4c0643c27cb8ab74f9939b8b877"
+          "before": "d242fc610310f32397ca36d96d9d0aeb30fae4c0643c27cb8ab74f9939b8b877",
+          "after": "b290c6e471a4d67c9add528c21cb4d7c1b0e79bd736d64347b0295fd33826e26"
         },
         {
           "kind": "densityLevel",
           "level": "Q1",
           "before": {
-            "days": 162,
-            "githubColor": "#9be9a8"
-          },
-          "after": {
             "days": 161,
             "githubColor": "#9be9a8"
-          }
-        },
-        {
-          "kind": "densityLevel",
-          "level": "Q2",
-          "before": {
-            "days": 93,
-            "githubColor": "#40c463"
           },
           "after": {
-            "days": 96,
-            "githubColor": "#40c463"
-          }
-        },
-        {
-          "kind": "densityLevel",
-          "level": "Q3",
-          "before": {
-            "days": 20,
-            "githubColor": "#30a14e"
-          },
-          "after": {
-            "days": 19,
-            "githubColor": "#30a14e"
+            "days": 162,
+            "githubColor": "#9be9a8"
           }
         }
       ]
