@@ -2,17 +2,17 @@
   "username": "ClarusIubar",
   "window": {
     "start": "2025-11-30",
-    "end": "2026-12-01",
-    "totalDays": 367
+    "end": "2026-12-02",
+    "totalDays": 368
   },
   "summary": {
-    "totalContributions": 39878,
-    "activeDays": 290,
+    "totalContributions": 39880,
+    "activeDays": 291,
     "maxDayCount": 594,
     "currentMonth": "2026-12",
-    "currentMonthContributions": 0,
-    "currentMonthActiveDays": 0,
-    "generatedAt": "2026-11-30T16:07:58.105Z"
+    "currentMonthContributions": 8,
+    "currentMonthActiveDays": 1,
+    "generatedAt": "2026-12-01T16:10:18.708Z"
   },
   "calendar": {
     "apiColors": [
@@ -28,63 +28,39 @@
       "#39d353"
     ],
     "isHalloween": false,
-    "levelAssignmentFingerprint": "d242fc610310f32397ca36d96d9d0aeb30fae4c0643c27cb8ab74f9939b8b877"
+    "levelAssignmentFingerprint": "b290c6e471a4d67c9add528c21cb4d7c1b0e79bd736d64347b0295fd33826e26"
   },
   "freshness": {
     "status": "current",
-    "dataThrough": "2026-12-01",
+    "dataThrough": "2026-12-02",
     "comparison": {
       "changed": true,
       "changes": [
         {
           "kind": "totalContributions",
-          "before": 39868,
-          "after": 39878
+          "before": 39878,
+          "after": 39880
         },
         {
           "kind": "window.end",
-          "before": "2026-11-30",
-          "after": "2026-12-01"
+          "before": "2026-12-01",
+          "after": "2026-12-02"
         },
         {
           "kind": "levelAssignments",
-          "before": "49741603edfb31488edc228cacada2db48c17d73ab9976eee10cee6cb8e977de",
-          "after": "d242fc610310f32397ca36d96d9d0aeb30fae4c0643c27cb8ab74f9939b8b877"
+          "before": "d242fc610310f32397ca36d96d9d0aeb30fae4c0643c27cb8ab74f9939b8b877",
+          "after": "b290c6e471a4d67c9add528c21cb4d7c1b0e79bd736d64347b0295fd33826e26"
         },
         {
           "kind": "densityLevel",
           "level": "Q1",
           "before": {
-            "days": 162,
-            "githubColor": "#9be9a8"
-          },
-          "after": {
             "days": 161,
             "githubColor": "#9be9a8"
-          }
-        },
-        {
-          "kind": "densityLevel",
-          "level": "Q2",
-          "before": {
-            "days": 93,
-            "githubColor": "#40c463"
           },
           "after": {
-            "days": 96,
-            "githubColor": "#40c463"
-          }
-        },
-        {
-          "kind": "densityLevel",
-          "level": "Q3",
-          "before": {
-            "days": 20,
-            "githubColor": "#30a14e"
-          },
-          "after": {
-            "days": 19,
-            "githubColor": "#30a14e"
+            "days": 162,
+            "githubColor": "#9be9a8"
           }
         }
       ]
@@ -94,9 +70,9 @@
     {
       "key": "COUNT_1_50",
       "label": "1-50",
-      "days": 69,
-      "share": 0.23793103448275862,
-      "shareOfYear": 0.1880108991825613,
+      "days": 70,
+      "share": 0.24054982817869416,
+      "shareOfYear": 0.19021739130434784,
       "minCount": 1,
       "maxCount": 50,
       "rangeLabel": "1-50"
@@ -105,8 +81,8 @@
       "key": "COUNT_51_100",
       "label": "51-100",
       "days": 52,
-      "share": 0.1793103448275862,
-      "shareOfYear": 0.14168937329700274,
+      "share": 0.17869415807560138,
+      "shareOfYear": 0.14130434782608695,
       "minCount": 52,
       "maxCount": 100,
       "rangeLabel": "51-100"
@@ -115,8 +91,8 @@
       "key": "COUNT_101_150",
       "label": "101-150",
       "days": 64,
-      "share": 0.2206896551724138,
-      "shareOfYear": 0.17438692098092642,
+      "share": 0.21993127147766323,
+      "shareOfYear": 0.17391304347826086,
       "minCount": 101,
       "maxCount": 149,
       "rangeLabel": "101-150"
@@ -125,8 +101,8 @@
       "key": "COUNT_151_PLUS",
       "label": "150+",
       "days": 105,
-      "share": 0.3620689655172414,
-      "shareOfYear": 0.28610354223433243,
+      "share": 0.36082474226804123,
+      "shareOfYear": 0.28532608695652173,
       "minCount": 151,
       "maxCount": 594,
       "rangeLabel": "150+"
