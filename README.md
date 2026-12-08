@@ -1,7 +1,7 @@
 ## Contribution Activity
 
 <p align="center">
-  <img src="./metrics/contribution-activity.svg?v=d805be41f7a2" width="100%" alt="contribution activity metrics" />
+  <img src="./metrics/contribution-activity.svg?v=48fb89a1877d" width="100%" alt="contribution activity metrics" />
 </p>
 
 ## Languages
