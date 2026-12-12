@@ -1,18 +1,18 @@
 {
   "username": "ClarusIubar",
   "window": {
-    "start": "2025-12-07",
-    "end": "2026-12-12",
-    "totalDays": 371
+    "start": "2025-12-14",
+    "end": "2026-12-13",
+    "totalDays": 365
   },
   "summary": {
-    "totalContributions": 39920,
-    "activeDays": 301,
-    "maxDayCount": 594,
+    "totalContributions": 39924,
+    "activeDays": 302,
+    "maxDayCount": 578,
     "currentMonth": "2026-12",
-    "currentMonthContributions": 75,
-    "currentMonthActiveDays": 11,
-    "generatedAt": "2026-12-11T16:08:57.298Z"
+    "currentMonthContributions": 80,
+    "currentMonthActiveDays": 12,
+    "generatedAt": "2026-12-12T16:08:15.107Z"
   },
   "calendar": {
     "apiColors": [
@@ -28,24 +28,24 @@
       "#39d353"
     ],
     "isHalloween": false,
-    "levelAssignmentFingerprint": "a697198fb4fc72f43e1a05d6d7ce01331f8c2465297127a2eea4caf5d742e0fe"
+    "levelAssignmentFingerprint": "e06b9c04f443e39b7df8673eecacff23d5b36573dfc12da260e9f37446538b64"
   },
   "levels": [
     {
       "key": "FIRST_QUARTILE",
       "label": "Q1",
-      "days": 172,
-      "share": 0.5714285714285714,
-      "shareOfYear": 0.4636118598382749,
+      "days": 174,
+      "share": 0.5761589403973509,
+      "shareOfYear": 0.4767123287671233,
       "color": "#0e4429",
       "githubColor": "#9be9a8"
     },
     {
       "key": "SECOND_QUARTILE",
       "label": "Q2",
-      "days": 96,
-      "share": 0.31893687707641194,
-      "shareOfYear": 0.2587601078167116,
+      "days": 94,
+      "share": 0.31125827814569534,
+      "shareOfYear": 0.25753424657534246,
       "color": "#006d32",
       "githubColor": "#40c463"
     },
@@ -53,52 +53,81 @@
       "key": "THIRD_QUARTILE",
       "label": "Q3",
       "days": 19,
-      "share": 0.06312292358803986,
-      "shareOfYear": 0.05121293800539083,
+      "share": 0.06291390728476821,
+      "shareOfYear": 0.052054794520547946,
       "color": "#26a641",
       "githubColor": "#30a14e"
     },
     {
       "key": "FOURTH_QUARTILE",
       "label": "Q4",
-      "days": 14,
-      "share": 0.046511627906976744,
-      "shareOfYear": 0.03773584905660377,
+      "days": 15,
+      "share": 0.04966887417218543,
+      "shareOfYear": 0.0410958904109589,
       "color": "#39d353",
       "githubColor": "#216e39"
     }
   ],
   "freshness": {
     "status": "current",
-    "dataThrough": "2026-12-12",
+    "dataThrough": "2026-12-13",
     "comparison": {
       "changed": true,
       "changes": [
         {
           "kind": "totalContributions",
-          "before": 39910,
-          "after": 39920
+          "before": 39920,
+          "after": 39924
+        },
+        {
+          "kind": "window.start",
+          "before": "2025-12-07",
+          "after": "2025-12-14"
         },
         {
           "kind": "window.end",
-          "before": "2026-12-11",
-          "after": "2026-12-12"
+          "before": "2026-12-12",
+          "after": "2026-12-13"
         },
         {
           "kind": "levelAssignments",
-          "before": "dfd7654faa4ea48ae20ca1eab7d6b23199d755d4c8d0fdc19f27fcfb0069d7e7",
-          "after": "a697198fb4fc72f43e1a05d6d7ce01331f8c2465297127a2eea4caf5d742e0fe"
+          "before": "a697198fb4fc72f43e1a05d6d7ce01331f8c2465297127a2eea4caf5d742e0fe",
+          "after": "e06b9c04f443e39b7df8673eecacff23d5b36573dfc12da260e9f37446538b64"
         },
         {
           "kind": "densityLevel",
           "level": "Q1",
           "before": {
-            "days": 171,
+            "days": 172,
             "githubColor": "#9be9a8"
           },
           "after": {
-            "days": 172,
+            "days": 174,
             "githubColor": "#9be9a8"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q2",
+          "before": {
+            "days": 96,
+            "githubColor": "#40c463"
+          },
+          "after": {
+            "days": 94,
+            "githubColor": "#40c463"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q4",
+          "before": {
+            "days": 14,
+            "githubColor": "#216e39"
+          },
+          "after": {
+            "days": 15,
+            "githubColor": "#216e39"
           }
         }
       ]
