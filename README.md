@@ -1,13 +1,13 @@
 ## Contribution Activity
 
 <p align="center">
-  <img src="./metrics/contribution-activity.svg?v=4dc035ac31cb" width="100%" alt="contribution activity metrics" />
+  <img src="./metrics/contribution-activity.svg?v=0a4dfc221a04" width="100%" alt="contribution activity metrics" />
 </p>
 
 ## Languages
 
 <p align="center">
-  <img src="./metrics/metrics.languages.linguist.svg?v=550d6227d2cd" width="100%" alt="language metrics" />
+  <img src="./metrics/metrics.languages.linguist.svg?v=edb867db2e63" width="100%" alt="language metrics" />
 </p>
 
 ## AI-generated Music
