@@ -2,17 +2,17 @@
   "username": "ClarusIubar",
   "window": {
     "start": "2025-12-21",
-    "end": "2026-12-25",
-    "totalDays": 370
+    "end": "2026-12-26",
+    "totalDays": 371
   },
   "summary": {
-    "totalContributions": 39956,
-    "activeDays": 314,
-    "maxDayCount": 594,
+    "totalContributions": 39960,
+    "activeDays": 315,
+    "maxDayCount": 579,
     "currentMonth": "2026-12",
     "currentMonthContributions": 139,
-    "currentMonthActiveDays": 24,
-    "generatedAt": "2026-12-24T16:06:50.232Z"
+    "currentMonthActiveDays": 25,
+    "generatedAt": "2026-12-25T16:06:38.979Z"
   },
   "calendar": {
     "apiColors": [
@@ -28,77 +28,113 @@
       "#39d353"
     ],
     "isHalloween": false,
-    "levelAssignmentFingerprint": "9a880fdd68b847d376774587c6a778197984bae2c62ef19d82b03a95b6631693"
+    "levelAssignmentFingerprint": "5528599bae53abff6efdc3e1a03392a9923a73b8595dc599697979823188ccfa"
   },
   "levels": [
     {
       "key": "FIRST_QUARTILE",
       "label": "Q1",
-      "days": 185,
-      "share": 0.589171974522293,
-      "shareOfYear": 0.5,
+      "days": 189,
+      "share": 0.6,
+      "shareOfYear": 0.5094339622641509,
       "color": "#0e4429",
       "githubColor": "#9be9a8"
     },
     {
       "key": "SECOND_QUARTILE",
       "label": "Q2",
-      "days": 97,
-      "share": 0.3089171974522293,
-      "shareOfYear": 0.26216216216216215,
+      "days": 92,
+      "share": 0.2920634920634921,
+      "shareOfYear": 0.24797843665768193,
       "color": "#006d32",
       "githubColor": "#40c463"
     },
     {
       "key": "THIRD_QUARTILE",
       "label": "Q3",
-      "days": 18,
-      "share": 0.05732484076433121,
-      "shareOfYear": 0.04864864864864865,
+      "days": 19,
+      "share": 0.06031746031746032,
+      "shareOfYear": 0.05121293800539083,
       "color": "#26a641",
       "githubColor": "#30a14e"
     },
     {
       "key": "FOURTH_QUARTILE",
       "label": "Q4",
-      "days": 14,
-      "share": 0.044585987261146494,
-      "shareOfYear": 0.03783783783783784,
+      "days": 15,
+      "share": 0.047619047619047616,
+      "shareOfYear": 0.04043126684636118,
       "color": "#39d353",
       "githubColor": "#216e39"
     }
   ],
   "freshness": {
     "status": "current",
-    "dataThrough": "2026-12-25",
+    "dataThrough": "2026-12-26",
     "comparison": {
       "changed": true,
       "changes": [
         {
           "kind": "totalContributions",
-          "before": 39953,
-          "after": 39956
+          "before": 39956,
+          "after": 39960
         },
         {
           "kind": "window.end",
-          "before": "2026-12-24",
-          "after": "2026-12-25"
+          "before": "2026-12-25",
+          "after": "2026-12-26"
         },
         {
           "kind": "levelAssignments",
-          "before": "8053f721c4bbe0162455e882b8e89fe13b65a003f94c4c7ee358835538678438",
-          "after": "9a880fdd68b847d376774587c6a778197984bae2c62ef19d82b03a95b6631693"
+          "before": "9a880fdd68b847d376774587c6a778197984bae2c62ef19d82b03a95b6631693",
+          "after": "5528599bae53abff6efdc3e1a03392a9923a73b8595dc599697979823188ccfa"
         },
         {
           "kind": "densityLevel",
           "level": "Q1",
           "before": {
-            "days": 184,
+            "days": 185,
             "githubColor": "#9be9a8"
           },
           "after": {
-            "days": 185,
+            "days": 189,
             "githubColor": "#9be9a8"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q2",
+          "before": {
+            "days": 97,
+            "githubColor": "#40c463"
+          },
+          "after": {
+            "days": 92,
+            "githubColor": "#40c463"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q3",
+          "before": {
+            "days": 18,
+            "githubColor": "#30a14e"
+          },
+          "after": {
+            "days": 19,
+            "githubColor": "#30a14e"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q4",
+          "before": {
+            "days": 14,
+            "githubColor": "#216e39"
+          },
+          "after": {
+            "days": 15,
+            "githubColor": "#216e39"
           }
         }
       ]
