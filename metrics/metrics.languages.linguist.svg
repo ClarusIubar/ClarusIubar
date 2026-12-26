@@ -18,7 +18,7 @@
 
   <text x="42" y="48" class="eyebrow">VISIBLE REPOSITORIES</text>
   <text x="42" y="82" class="title">Languages</text>
-  <text x="42" y="106" class="subtitle">18 languages - 243.37 MB visible language bytes - 101/118 repos with language data - 1,571 build artifacts excluded</text>
+  <text x="42" y="106" class="subtitle">18 languages - 243.38 MB visible language bytes - 101/118 repos with language data - 1,571 build artifacts excluded</text>
 
   <rect x="42" y="120" width="816" height="14" rx="7" fill="#21262d" />
   <rect x="42" y="120" width="450" height="14" rx="3" fill="#3572A5" /><rect x="492" y="120" width="170" height="14" rx="3" fill="#3178c6" /><rect x="662" y="120" width="130" height="14" rx="3" fill="#f1e05a" /><rect x="792" y="120" width="16" height="14" rx="3" fill="#012456" /><rect x="808" y="120" width="9" height="14" rx="3" fill="#7355dd" /><rect x="817" y="120" width="7" height="14" rx="3" fill="#e38c00" /><rect x="824" y="120" width="7" height="14" rx="3" fill="#dea584" /><rect x="831" y="120" width="6" height="14" rx="3" fill="#89e051" />
@@ -49,7 +49,7 @@
   <text x="840" y="234" class="muted" text-anchor="end">0.9%</text>
   <circle cx="48" cy="262" r="5.5" fill="#dea584" />
   <text x="66" y="266" class="language">Rust</text>
-  <text x="308" y="266" class="value" text-anchor="end">2.05 MB</text>
+  <text x="308" y="266" class="value" text-anchor="end">2.06 MB</text>
   <text x="388" y="266" class="muted" text-anchor="end">0.8%</text>
   <circle cx="500" cy="262" r="5.5" fill="#89e051" />
   <text x="518" y="266" class="language">Shell</text>
