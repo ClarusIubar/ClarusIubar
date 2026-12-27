@@ -2,17 +2,17 @@
   "username": "ClarusIubar",
   "window": {
     "start": "2025-12-28",
-    "end": "2026-12-27",
-    "totalDays": 365
+    "end": "2026-12-28",
+    "totalDays": 366
   },
   "summary": {
-    "totalContributions": 39966,
-    "activeDays": 316,
-    "maxDayCount": 579,
+    "totalContributions": 39983,
+    "activeDays": 317,
+    "maxDayCount": 594,
     "currentMonth": "2026-12",
-    "currentMonthContributions": 161,
-    "currentMonthActiveDays": 26,
-    "generatedAt": "2026-12-26T16:06:07.175Z"
+    "currentMonthContributions": 214,
+    "currentMonthActiveDays": 27,
+    "generatedAt": "2026-12-27T16:06:02.115Z"
   },
   "calendar": {
     "apiColors": [
@@ -28,44 +28,75 @@
       "#39d353"
     ],
     "isHalloween": false,
-    "levelAssignmentFingerprint": "2bb014aeaff6326b32782574894ca634c7b5d6a73ce191c4ca8b4f0c82ad269b"
+    "levelAssignmentFingerprint": "d1061136ee9d790423daac0612ed241544abf2b80018da1a30aa3233bf674d50"
   },
   "freshness": {
     "status": "current",
-    "dataThrough": "2026-12-27",
+    "dataThrough": "2026-12-28",
     "comparison": {
       "changed": true,
       "changes": [
         {
           "kind": "totalContributions",
-          "before": 39960,
-          "after": 39966
-        },
-        {
-          "kind": "window.start",
-          "before": "2025-12-21",
-          "after": "2025-12-28"
+          "before": 39966,
+          "after": 39983
         },
         {
           "kind": "window.end",
-          "before": "2026-12-26",
-          "after": "2026-12-27"
+          "before": "2026-12-27",
+          "after": "2026-12-28"
         },
         {
           "kind": "levelAssignments",
-          "before": "5528599bae53abff6efdc3e1a03392a9923a73b8595dc599697979823188ccfa",
-          "after": "2bb014aeaff6326b32782574894ca634c7b5d6a73ce191c4ca8b4f0c82ad269b"
+          "before": "2bb014aeaff6326b32782574894ca634c7b5d6a73ce191c4ca8b4f0c82ad269b",
+          "after": "d1061136ee9d790423daac0612ed241544abf2b80018da1a30aa3233bf674d50"
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q1",
+          "before": {
+            "days": 189,
+            "githubColor": "#9be9a8"
+          },
+          "after": {
+            "days": 188,
+            "githubColor": "#9be9a8"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q2",
+          "before": {
+            "days": 92,
+            "githubColor": "#40c463"
+          },
+          "after": {
+            "days": 97,
+            "githubColor": "#40c463"
+          }
         },
         {
           "kind": "densityLevel",
           "level": "Q3",
           "before": {
-            "days": 19,
+            "days": 20,
             "githubColor": "#30a14e"
           },
           "after": {
-            "days": 20,
+            "days": 18,
             "githubColor": "#30a14e"
+          }
+        },
+        {
+          "kind": "densityLevel",
+          "level": "Q4",
+          "before": {
+            "days": 15,
+            "githubColor": "#216e39"
+          },
+          "after": {
+            "days": 14,
+            "githubColor": "#216e39"
           }
         }
       ]
@@ -75,36 +106,36 @@
     {
       "key": "FIRST_QUARTILE",
       "label": "Q1",
-      "days": 189,
-      "share": 0.5981012658227848,
-      "shareOfYear": 0.5178082191780822,
+      "days": 188,
+      "share": 0.5930599369085173,
+      "shareOfYear": 0.5136612021857924,
       "color": "#0e4429",
       "githubColor": "#9be9a8"
     },
     {
       "key": "SECOND_QUARTILE",
       "label": "Q2",
-      "days": 92,
-      "share": 0.2911392405063291,
-      "shareOfYear": 0.25205479452054796,
+      "days": 97,
+      "share": 0.305993690851735,
+      "shareOfYear": 0.2650273224043716,
       "color": "#006d32",
       "githubColor": "#40c463"
     },
     {
       "key": "THIRD_QUARTILE",
       "label": "Q3",
-      "days": 20,
-      "share": 0.06329113924050633,
-      "shareOfYear": 0.0547945205479452,
+      "days": 18,
+      "share": 0.056782334384858045,
+      "shareOfYear": 0.04918032786885246,
       "color": "#26a641",
       "githubColor": "#30a14e"
     },
     {
       "key": "FOURTH_QUARTILE",
       "label": "Q4",
-      "days": 15,
-      "share": 0.04746835443037975,
-      "shareOfYear": 0.0410958904109589,
+      "days": 14,
+      "share": 0.04416403785488959,
+      "shareOfYear": 0.03825136612021858,
       "color": "#39d353",
       "githubColor": "#216e39"
     }
@@ -113,41 +144,41 @@
     {
       "key": "COUNT_1_50",
       "label": "1-50",
-      "days": 94,
-      "share": 0.2974683544303797,
-      "shareOfYear": 0.25753424657534246,
+      "days": 95,
+      "share": 0.2996845425867508,
+      "shareOfYear": 0.25956284153005466,
       "minCount": 1,
-      "maxCount": 50,
+      "maxCount": 49,
       "rangeLabel": "1-50"
     },
     {
       "key": "COUNT_51_100",
       "label": "51-100",
       "days": 53,
-      "share": 0.16772151898734178,
-      "shareOfYear": 0.14520547945205478,
-      "minCount": 53,
-      "maxCount": 99,
+      "share": 0.167192429022082,
+      "shareOfYear": 0.1448087431693989,
+      "minCount": 52,
+      "maxCount": 100,
       "rangeLabel": "51-100"
     },
     {
       "key": "COUNT_101_150",
       "label": "101-150",
-      "days": 63,
-      "share": 0.19936708860759494,
-      "shareOfYear": 0.1726027397260274,
+      "days": 64,
+      "share": 0.20189274447949526,
+      "shareOfYear": 0.17486338797814208,
       "minCount": 101,
-      "maxCount": 150,
+      "maxCount": 149,
       "rangeLabel": "101-150"
     },
     {
       "key": "COUNT_151_PLUS",
       "label": "150+",
-      "days": 106,
-      "share": 0.33544303797468356,
-      "shareOfYear": 0.29041095890410956,
-      "minCount": 152,
-      "maxCount": 579,
+      "days": 105,
+      "share": 0.3312302839116719,
+      "shareOfYear": 0.28688524590163933,
+      "minCount": 151,
+      "maxCount": 594,
       "rangeLabel": "150+"
     }
   ]
