@@ -1,6 +1,6 @@
 {
   "username": "ClarusIubar",
-  "generatedAt": "2026-12-29T16:07:08.840Z",
+  "generatedAt": "2026-12-30T16:06:44.519Z",
   "source": {
     "ownerAffiliations": [
       "OWNER"
@@ -22,8 +22,8 @@
     "privateRepositoriesIncluded": 89,
     "repositoriesWithLanguages": 101,
     "languageCount": 18,
-    "totalLanguageBytes": 255656308,
-    "displayedLanguageBytes": 249225078,
+    "totalLanguageBytes": 255808012,
+    "displayedLanguageBytes": 249358799,
     "displayedLanguageCount": 8,
     "excludedArtifactFiles": 1571,
     "excludedArtifactBytes": 18157503
@@ -31,187 +31,187 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 140633862,
+      "bytes": 140642411,
       "repositories": 72,
       "color": "#3572A5",
-      "share": 0.5500895444363532
+      "share": 0.5497967397518417
     },
     {
       "name": "TypeScript",
       "bytes": 53054897,
       "repositories": 26,
       "color": "#3178c6",
-      "share": 0.20752430251007145
+      "share": 0.2074012326087738
     },
     {
       "name": "JavaScript",
-      "bytes": 40729352,
+      "bytes": 40744614,
       "repositories": 44,
       "color": "#f1e05a",
-      "share": 0.15931291630793637
+      "share": 0.15927809954599859
     },
     {
       "name": "PowerShell",
       "bytes": 5075600,
       "repositories": 17,
       "color": "#012456",
-      "share": 0.019853216373601077
+      "share": 0.019841442651921316
     },
     {
       "name": "C#",
       "bytes": 2772819,
       "repositories": 8,
       "color": "#7355dd",
-      "share": 0.010845885328203988
+      "share": 0.010839453300626096
     },
     {
       "name": "Rust",
-      "bytes": 2597258,
+      "bytes": 2707168,
       "repositories": 3,
       "color": "#dea584",
-      "share": 0.010159178235492628
+      "share": 0.010582811612640186
     },
     {
       "name": "SQL",
       "bytes": 2345137,
       "repositories": 18,
       "color": "#e38c00",
-      "share": 0.00917300659759195
+      "share": 0.009167566651508944
     },
     {
       "name": "Shell",
       "bytes": 2016153,
       "repositories": 15,
       "color": "#89e051",
-      "share": 0.007886185229585651
+      "share": 0.007881508418117881
     },
     {
       "name": "Dart",
       "bytes": 1832894,
       "repositories": 2,
       "color": "#00B4AB",
-      "share": 0.007169367399297654
+      "share": 0.007165115688401503
     },
     {
       "name": "CSS",
-      "bytes": 1504405,
+      "bytes": 1516820,
       "repositories": 31,
       "color": "#663399",
-      "share": 0.005884482224471457
+      "share": 0.005929524990796613
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 1262064,
       "repositories": 4,
       "color": "#DA5B0B",
-      "share": 0.004936565070007974
+      "share": 0.004933637496858386
     },
     {
       "name": "YAML",
-      "bytes": 1153468,
+      "bytes": 1153813,
       "repositories": 55,
       "color": "#cb171e",
-      "share": 0.004511791666802917
+      "share": 0.0045104646683232115
     },
     {
       "name": "HTML",
-      "bytes": 563117,
+      "bytes": 568340,
       "repositories": 43,
       "color": "#e34c26",
-      "share": 0.002202632919192434
+      "share": 0.0022217443291025615
     },
     {
       "name": "XML",
       "bytes": 38545,
       "repositories": 3,
       "color": "#0060ac",
-      "share": 0.00015076882045875434
+      "share": 0.0001506794087434603
     },
     {
       "name": "C++",
       "bytes": 32704,
       "repositories": 2,
       "color": "#f34b7d",
-      "share": 0.00012792174093353487
+      "share": 0.0001278458784160365
     },
     {
       "name": "C",
       "bytes": 32511,
       "repositories": 3,
       "color": "#555555",
-      "share": 0.00012716682116836327
+      "share": 0.00012709140634735083
     },
     {
       "name": "Kotlin",
       "bytes": 9722,
       "repositories": 2,
       "color": "#A97BFF",
-      "share": 0.000038027616357504464
+      "share": 0.00003800506451690028
     },
     {
       "name": "Swift",
       "bytes": 1800,
       "repositories": 2,
       "color": "#F05138",
-      "share": 0.00000704070247310307
+      "share": 0.00000703652706546189
     }
   ],
   "displayedLanguages": [
     {
       "name": "Python",
-      "bytes": 140633862,
+      "bytes": 140642411,
       "repositories": 72,
       "color": "#3572A5",
-      "share": 0.5500895444363532
+      "share": 0.5497967397518417
     },
     {
       "name": "TypeScript",
       "bytes": 53054897,
       "repositories": 26,
       "color": "#3178c6",
-      "share": 0.20752430251007145
+      "share": 0.2074012326087738
     },
     {
       "name": "JavaScript",
-      "bytes": 40729352,
+      "bytes": 40744614,
       "repositories": 44,
       "color": "#f1e05a",
-      "share": 0.15931291630793637
+      "share": 0.15927809954599859
     },
     {
       "name": "PowerShell",
       "bytes": 5075600,
       "repositories": 17,
       "color": "#012456",
-      "share": 0.019853216373601077
+      "share": 0.019841442651921316
     },
     {
       "name": "C#",
       "bytes": 2772819,
       "repositories": 8,
       "color": "#7355dd",
-      "share": 0.010845885328203988
+      "share": 0.010839453300626096
     },
     {
       "name": "Rust",
-      "bytes": 2597258,
+      "bytes": 2707168,
       "repositories": 3,
       "color": "#dea584",
-      "share": 0.010159178235492628
+      "share": 0.010582811612640186
     },
     {
       "name": "SQL",
       "bytes": 2345137,
       "repositories": 18,
       "color": "#e38c00",
-      "share": 0.00917300659759195
+      "share": 0.009167566651508944
     },
     {
       "name": "Shell",
       "bytes": 2016153,
       "repositories": 15,
       "color": "#89e051",
-      "share": 0.007886185229585651
+      "share": 0.007881508418117881
     }
   ]
 }
