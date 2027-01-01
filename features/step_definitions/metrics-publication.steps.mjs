@@ -23,6 +23,7 @@ Before(function () {
     runPullRequestCommitSha: null,
     commitSha: "a".repeat(40),
     failMerge: false,
+    staleBaseBranch: false,
     pendingPullRequestUrl: null,
     calls: [],
     result: null,
@@ -74,6 +75,14 @@ Before(function () {
       return { exitCode: 0, stdout: `${this.publication.commitSha}\n`, stderr: "" };
     }
     if (command === "gh" && args[0] === "pr" && args[1] === "merge") {
+      if (this.publication.staleBaseBranch) {
+        this.publication.staleBaseBranch = false;
+        return {
+          exitCode: 1,
+          stdout: "",
+          stderr: "GraphQL: Base branch was modified. Review and try the merge again.",
+        };
+      }
       return this.publication.failMerge
         ? { exitCode: 1, stdout: "", stderr: "merge blocked" }
         : { exitCode: 0, stdout: "", stderr: "" };
@@ -132,6 +141,10 @@ Given("GitHub rejects pull request creation with a diagnostic containing the cre
 
 Given("GitHub rejects pull request merging", function () {
   this.publication.failMerge = true;
+});
+
+Given("the base branch is modified during pull request merging", function () {
+  this.publication.staleBaseBranch = true;
 });
 
 Given("an open metrics pull request {string} already exists", function (url) {
@@ -197,6 +210,19 @@ Then("publication fails at {string}", function (stage) {
 
 Then("the pull request is not merged", function () {
   assert.equal(this.publication.calls.some(({ command, args }) => command === "gh" && args[1] === "merge"), false);
+});
+
+Then("it refreshes the pull request branch", function () {
+  assert.ok(this.publication.calls.some(({ command, args }) =>
+    command === "gh" && args[0] === "pr" && args[1] === "update-branch" && args.includes(PULL_REQUEST_URL),
+  ));
+});
+
+Then("it retries merging the pull request", function () {
+  const mergeCalls = this.publication.calls.filter(({ command, args }) =>
+    command === "gh" && args[0] === "pr" && args[1] === "merge",
+  );
+  assert.equal(mergeCalls.length, 2);
 });
 
 Then("it removes the temporary publication branch", function () {
