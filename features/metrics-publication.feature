@@ -115,6 +115,15 @@ Feature: Publish generated metrics through the protected default branch
     Then publication fails at "pull request merge"
     And the failure identifies the open pull request for recovery
 
+  Scenario: A stale base branch is refreshed before merging
+    Given the metrics workflow runs on "main" with run ID "12358"
+    And generated README and metrics files have changed
+    And the base branch is modified during pull request merging
+    When the workflow publishes the generated metrics
+    Then it refreshes the pull request branch
+    And it retries merging the pull request
+    And publication is reported as "merged"
+
   Scenario: A non-main dispatch cannot publish to the default branch
     Given the metrics workflow runs on "feature/test" with run ID "12349"
     And generated README and metrics files have changed

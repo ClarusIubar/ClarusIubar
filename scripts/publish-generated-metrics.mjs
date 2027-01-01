@@ -54,6 +54,10 @@ function isRetryablePullRequestCreateFailure(result) {
   return /GraphQL:\s*Something went wrong while executing your query\b/i.test(String(result.stderr ?? ""));
 }
 
+function isBaseBranchModifiedMergeFailure(result) {
+  return /GraphQL:\s*Base branch was modified\b/i.test(String(result.stderr ?? ""));
+}
+
 async function findRunPullRequest(runCommand, repository, branch, expectedCommitSha, environment) {
   const result = await runCommand("gh", [
     "pr", "list", "--repo", repository, "--base", "main", "--head", branch,
@@ -219,8 +223,17 @@ export async function publishGeneratedMetrics({ environment = process.env, runCo
   if (!url) throw new MetricsPublicationError("pull request creation", "GitHub did not return a pull request URL.");
 
   const mergeResult = await runCommand("gh", ["pr", "merge", url, "--repo", repository, "--squash", "--delete-branch"]);
-  if (mergeResult.exitCode !== 0) {
-    const detail = redact(mergeResult.stderr || mergeResult.errorCode, environment);
+  let finalMergeResult = mergeResult;
+  if (mergeResult.exitCode !== 0 && isBaseBranchModifiedMergeFailure(mergeResult)) {
+    const updateResult = await runCommand("gh", ["pr", "update-branch", url, "--repo", repository]);
+    if (updateResult.exitCode === 0) {
+      finalMergeResult = await runCommand("gh", ["pr", "merge", url, "--repo", repository, "--squash", "--delete-branch"]);
+    } else {
+      finalMergeResult = updateResult;
+    }
+  }
+  if (finalMergeResult.exitCode !== 0) {
+    const detail = redact(finalMergeResult.stderr || finalMergeResult.errorCode, environment);
     throw new MetricsPublicationError(
       "pull request merge",
       `Metrics are staged in ${url}, but the pull request could not be merged${detail ? `: ${detail}` : ""}`,
